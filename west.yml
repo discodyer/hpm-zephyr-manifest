@@ -29,6 +29,11 @@ manifest:
       revision: fe45d57dcb5c1764d7372d376e66badf7069ec79
       path: openocd-zephyr
 
+    - name: simplefoc
+      url: https://github.com/simplefoc/Arduino-FOC
+      revision: b3d8f3931342ae68a980d0140e24b9048eba098b
+      path: modules/lib/simplefoc
+
   self:
     path: manifest
     west-commands: scripts/west-commands.yml
