@@ -4,8 +4,6 @@ manifest:
   remotes:
     - name: zephyrproject-rtos
       url-base: https://github.com/zephyrproject-rtos
-    - name: hpmicro
-      url-base: https://github.com/hpmicro
     - name: discodyer
       url-base: https://github.com/discodyer
 
@@ -18,17 +16,17 @@ manifest:
       revision: 41d10b59730406bbab4ca9f1fbbe9e96aafb4966
       import: true
 
-    - name: hpm_sdk
-      remote: hpmicro
-      revision: ccc5ec467a047f3ea85cd2fa4565e91db7135a38
-      path: modules/hal/hpm_sdk
+    - name: hal_hpmicro
+      remote: discodyer
+      revision: 0b5981a8961cb1ad747461b3264ced60d7016d1f
+      path: modules/hal/hpmicro
 
     - name: hpm-zephyr
       revision: refs/heads/main
       path: modules/hpm-zephyr
 
     - name: openocd-zephyr
-      revision: 986968d99077e01f48c4dba269342bcd70669fa9
+      revision: fe45d57dcb5c1764d7372d376e66badf7069ec79
       path: openocd-zephyr
 
   self:

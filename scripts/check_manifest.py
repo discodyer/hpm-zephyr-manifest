@@ -13,7 +13,7 @@ from typing import Sequence
 
 ROOT = Path(__file__).resolve().parents[1]
 DEVELOPMENT_REVISION = "refs/heads/main"
-IMMUTABLE_PROJECTS = ("zephyr", "hpm_sdk", "openocd-zephyr")
+IMMUTABLE_PROJECTS = ("zephyr", "hal_hpmicro", "openocd-zephyr")
 COMMIT_SHA = re.compile(r"[0-9a-f]{40}")
 
 
